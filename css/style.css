@@ -227,6 +227,8 @@ html[lang="ar"] .sec-head h2, html[lang="ar"] .final h2 { line-height: 1.35; }
 .both > b { color: var(--muted); font-weight: 600; margin-inline-end: 4px; }
 .both > span { display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px; border-radius: 999px; background: rgba(181,235,156,.07); border: 1px solid rgba(181,235,156,.22); font-size: .88rem; }
 .both > span svg { color: var(--mint); }
+.both > span.gold { background: rgba(255,209,102,.10); border-color: rgba(255,209,102,.40); color: var(--gold); font-weight: 600; }
+.both > span.gold svg { color: var(--gold); }
 .price { text-align: center; padding-top: clamp(24px, 3vw, 34px); display: grid; justify-items: center; gap: 14px; }
 .price-keep { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0; color: #f0e2ef; font-weight: 600; font-size: clamp(1rem, 1.5vw, 1.15rem); }
 .price-keep svg { color: var(--gold); }
