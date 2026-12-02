@@ -38,6 +38,8 @@
     document.title = t("meta_title");
     $("#langName").textContent = info.name;
     $$("#langMenu button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.lang === lang)));
+    const podium = $("#podiumImg");
+    if (podium) podium.src = "/assets/podium/podium-" + lang + ".webp";
     buildCompare(); buildFaq();
     if (window.lucide) lucide.createIcons();
   }

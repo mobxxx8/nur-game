@@ -50,6 +50,8 @@ window.NUR_I18N = {
     badge_top: "GET IT ON", plan_once: "one-time", price_note: "Google Play shows the price in your local currency.",
     both_include: "Both include", swipe: "Swipe to see all six", music_label: "Music", real_play: "Real gameplay",
     r_weekly: "Weekly world challenge",
+    champ_kicker: "The world board", champ_title: "Your name on the world podium",
+    champ_text: "Reach the egg fastest and your name is engraved under a gold, silver or bronze cup. Share the world's top three with one tap — can you beat them?",
   },
   ar: {
     meta_title: "نور: رحلة النور — سباق الملايين نحو شرارة الحياة",
@@ -90,6 +92,8 @@ window.NUR_I18N = {
     badge_top: "احصل عليه من", plan_once: "مرة واحدة", price_note: "يعرض Google Play السعر بعملتك المحلية.",
     both_include: "تشمل النسختان", swipe: "اسحب لتشاهد الأنماط الستة", music_label: "الموسيقى", real_play: "لعب حقيقي",
     r_weekly: "التحدي العالمي الأسبوعي",
+    champ_kicker: "لوحة العالم", champ_title: "اسمك على منصة أبطال العالم",
+    champ_text: "اوصل إلى البويضة بأسرع وقت، ويُنحت اسمك تحت كأس ذهبي أو فضي أو برونزي. شارك أفضل ثلاثة في العالم بلمسة واحدة… هل تستطيع هزيمتهم؟",
   },
   de: {
     meta_title: "NUR: Reise des Lichts — das Rennen von Millionen zum Funken des Lebens",
@@ -130,6 +134,8 @@ window.NUR_I18N = {
     badge_top: "JETZT BEI", plan_once: "einmalig", price_note: "Google Play zeigt den Preis in deiner Landeswährung.",
     both_include: "In beiden enthalten", swipe: "Wische, um alle sechs zu sehen", music_label: "Musik", real_play: "Echtes Gameplay",
     r_weekly: "Wöchentliche Welt-Challenge",
+    champ_kicker: "Die Weltrangliste", champ_title: "Dein Name auf dem Weltpodest",
+    champ_text: "Erreiche die Eizelle am schnellsten und dein Name wird unter einem Gold-, Silber- oder Bronzepokal eingraviert. Teile die drei Besten der Welt mit einem Tipp – kannst du sie schlagen?",
   },
   es: {
     meta_title: "NUR: Viaje de Luz — la carrera de millones hacia la chispa de la vida",
@@ -170,6 +176,8 @@ window.NUR_I18N = {
     badge_top: "DISPONIBLE EN", plan_once: "pago único", price_note: "Google Play muestra el precio en tu moneda local.",
     both_include: "Ambas incluyen", swipe: "Desliza para ver los seis", music_label: "Música", real_play: "Juego real",
     r_weekly: "Desafío mundial semanal",
+    champ_kicker: "La clasificación mundial", champ_title: "Tu nombre en el podio mundial",
+    champ_text: "Llega al óvulo antes que nadie y tu nombre quedará grabado bajo una copa de oro, plata o bronce. Comparte a los tres mejores del mundo con un toque: ¿puedes ganarles?",
   },
   fr: {
     meta_title: "NUR : Voyage de Lumière — la course de millions vers l’étincelle de la vie",
@@ -210,6 +218,8 @@ window.NUR_I18N = {
     badge_top: "DISPONIBLE SUR", plan_once: "paiement unique", price_note: "Google Play affiche le prix dans ta devise locale.",
     both_include: "Inclus dans les deux", swipe: "Fais glisser pour voir les six modes", music_label: "Musique", real_play: "Vrai gameplay",
     r_weekly: "Défi mondial de la semaine",
+    champ_kicker: "Le classement mondial", champ_title: "Ton nom sur le podium mondial",
+    champ_text: "Atteins l’ovule le plus vite et ton nom est gravé sous une coupe d’or, d’argent ou de bronze. Partage les trois meilleurs du monde d’un geste : peux-tu les battre ?",
   },
   pt: {
     meta_title: "NUR: Jornada da Luz — a corrida de milhões até a centelha da vida",
@@ -250,6 +260,8 @@ window.NUR_I18N = {
     badge_top: "DISPONÍVEL NO", plan_once: "pagamento único", price_note: "O Google Play mostra o preço na sua moeda local.",
     both_include: "Ambas incluem", swipe: "Deslize para ver os seis", music_label: "Música", real_play: "Jogo real",
     r_weekly: "Desafio mundial da semana",
+    champ_kicker: "O ranking mundial", champ_title: "Seu nome no pódio mundial",
+    champ_text: "Chegue ao óvulo mais rápido e seu nome fica gravado sob uma taça de ouro, prata ou bronze. Compartilhe os três melhores do mundo com um toque: você consegue vencê-los?",
   },
   zh: {
     meta_title: "NUR：光之旅 —— 亿万选手奔向生命的火花",
@@ -290,5 +302,7 @@ window.NUR_I18N = {
     badge_top: "下载应用，请到", plan_once: "一次性购买", price_note: "Google Play 会以你当地的货币显示价格。",
     both_include: "两个版本都包含", swipe: "滑动查看全部六种玩法", music_label: "音乐", real_play: "真实游戏画面",
     r_weekly: "每周全球挑战",
+    champ_kicker: "世界排行榜", champ_title: "你的名字登上世界领奖台",
+    champ_text: "最快抵达卵子，你的名字就会刻在金、银、铜奖杯下方。一键分享世界前三名——你能打败他们吗？",
   },
 };
